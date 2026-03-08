@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Field</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div>
+      <h1>Student Registration Form</h1>
+      <a href="index.html">View basic format.</a>
+      <button
+        onclick="document.body.classList.toggle('dark-mode')"
+        style="
+          position: fixed;
+          top: 20px;
+          right: 20px;
+          padding: 10px 15px;
+          border: none;
+          border-radius: 20px;
+          cursor: pointer;
+        "
+      >
+        Toggle Mode
+      </button>
+      <form action="">
+        <fieldset>
+          <legend><b>Personal Information</b></legend>
+          <label for="name"><b>Full Name:</b></label>
+          <br />
+          <input type="text" name="name" id="name" />
+          <br />
+          <label for="email"><b>Email:</b></label>
+          <br />
+          <input type="email" name="email" id="email" />
+          <br />
+          <label for="password"><b>Password:</b></label>
+          <br />
+          <input type="password" name="password" id="password" />
+          <br />
+          <label for="age"><b>Age:</b></label>
+          <br />
+          <input type="number" name="age" id="age" />
+          <br />
+          <label for="birth"><b>Date of Birth:</b></label>
+          <br />
+          <input type="date" name="birth" id="birth" />
+        </fieldset>
+        <br />
+        <fieldset>
+          <legend><b>Gender</b></legend>
+          <input type="radio" name="Gender" id="male" />
+          <label for="male">Male</label>
+          <input type="radio" name="Gender" id="female" />
+          <label for="female">Female</label>
+          <input type="radio" name="Gender" id="other" />
+          <label for="other">Other</label>
+        </fieldset>
+        <br />
+        <fieldset>
+          <legend><b>Course Details</b></legend>
+          <label for="course"><b>Select Course:</b></label>
+          <br />
+          <select name="course" id="course">
+            <option value="none">---Select Course---</option>
+            <option value="graphics">Graphics Design</option>
+            <option value="ui">UI Design & Development</option>
+            <option value="ux">UX Research</option>
+            <option value="front">Front-End Development</option>
+            <option value="python">Python</option>
+            <option value="marketing">Digital Marketing</option>
+          </select>
+          <br />
+          <label for="skills">Skills (Select Multiple):</label>
+          <input type="checkbox" name="skills" id="html" />
+          <label for="html">HTML</label>
+          <input type="checkbox" name="skills" id="python" />
+          <label for="python">Python</label>
+          <input type="checkbox" name="skills" id="css" />
+          <label for="css">CSS</label>
+          <input type="checkbox" name="skills" id="java" />
+          <label for="java">Javascript</label>
+          <input type="checkbox" name="skills" id="figma" />
+          <label for="figma">Figma</label>
+          <input type="checkbox" name="skills" id="illustrator" />
+          <label for="illustrator">Adobe Illustrator</label>
+        </fieldset>
+        <br />
+        <fieldset>
+          <legend><b>Additional Information</b></legend>
+          <label for="bio"><b>Short Bio:</b></label>
+          <br />
+          <textarea name="bio" id="bio"></textarea>
+          <br />
+          <label for="picture"><b>Upload Profile Picture:</b></label>
+          <br />
+          <input type="file" name="picture" id="picture" />
+          <br />
+          <label for="experience"><b>Experience Level</b></label>
+          <br />
+          <input type="range" name="experience" id="experience" />
+          <br />
+          <label for="color"><b>Favrite Color:</b></label>
+          <input type="color" name="color" id="color" />
+        </fieldset>
+        <input type="submit" value="Register" />
+        <input type="reset" value="Clear Form" />
+      </form>
+    </div>
+  </body>
+</html>
